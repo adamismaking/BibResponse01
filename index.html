@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Attention Pull</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Move your attention toward your goals</h1>
+    </header>
+    <main>
+        <canvas id="attentionCanvas"></canvas>
+    </main>
+    <footer id="stats">
+        <div id="timer">Time Remaining: 90s</div>
+        <div id="attentionStats">Time near human goals: 0% | Time near tech goals: 0%</div>
+    </footer>
+    <div id="summary" class="hidden">
+        <div class="summary-content">
+            <h2>Session Complete</h2>
+            <p id="finalStats"></p>
+            <button onclick="location.reload()">Try Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
